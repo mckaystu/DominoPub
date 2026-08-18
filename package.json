@@ -1,0 +1,21 @@
+{
+  "name": "dominopub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HTTP-first event publisher using Upstash QStash, bridged to HCL Domino REST (DRAPI).",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start:receiver": "node receiver.js",
+    "start:mock-drapi": "node mock-drapi.js",
+    "publish:event": "node producer.js"
+  },
+  "dependencies": {
+    "@upstash/qstash": "^2.8.4",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
